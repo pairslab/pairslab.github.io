@@ -32,6 +32,8 @@
         {{ end }}
       </div>
     {{ end }}
+    {{ with $topic.media_note }}<p class="project-media-note">{{ . }}</p>{{ end }}
+    {{ with $topic.media_credit }}<p class="project-media-credit">{{ . | markdownify }}</p>{{ end }}
   </div>
   <div class="project-text">
     <h3>{{ $topic.title }}</h3>

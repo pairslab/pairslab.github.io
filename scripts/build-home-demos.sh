@@ -70,6 +70,8 @@ preview thermohands-pose.mp4 0 9 6.8 \
   '[0:v]fps=30,split[a][b];[a]crop=960:530:46:80[left];[b]crop=960:530:1152:140[right];[left][right]hstack,scale=1280:-2'
 
 # Simulation and learning. Keep the original 2 Hz observations in the radar demo.
+# Preserve all four rooms and the central divider for the synchronized viewer.
+preview tirecraft.mp4 0 38.14 3.2 '[0:v]crop=1232:456:24:120,scale=960:-2:flags=lanczos'
 preview seeking-physics.m4v 0 10 2 '[0:v]split[a][b];[a]crop=224:192:700:466[left];[b]crop=224:192:1000:466[right];[left][right]hstack'
 preview radargen.mp4 2 8 2 \
   '[0:v]split=3[a][b][c];[a]crop=512:286:80:66,scale=640:358[top];[b]crop=512:286:80:384,scale=640:358,pad=640:362:0:4:white[bottom];[top][bottom]vstack[left];[c]crop=1010:954:1086:118,scale=640:-2,pad=640:720:0:(oh-ih)/2:white[right];[left][right]hstack'

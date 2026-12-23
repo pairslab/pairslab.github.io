@@ -331,6 +331,7 @@
   min-height: calc(56.25cqw + 44px);
 }
 .project-media:has(.project-views) figure:not([hidden]) { min-height: calc(56.25cqw + 2px); }
+.project-media:has(.project-media-note) figure:not([hidden]) { min-height: 0; }
 .project-empty:not([hidden]) {
   display: grid;
   justify-items: center;
@@ -389,6 +390,19 @@
   font-weight: 550;
 }
 .open-recording::before { position: absolute; inset: 0; content: ""; }
+.project-media-note, .project-media-credit {
+  margin: 8px 0 0;
+  color: var(--body);
+  font-size: .92rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.project-media-credit { font-size: .83rem; margin-bottom: 6px; }
+.project-media-credit a {
+  color: var(--blue-hover);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
 .project-text {
   min-width: 0;
   padding-bottom: 24px;
