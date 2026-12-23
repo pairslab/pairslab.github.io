@@ -40,7 +40,8 @@ suffix=-background
 preview guide-navigation.mp4 2.8 10 2.8 '[0:v]crop=1456:1080:464:0'
 preview palm-progress.mp4 0 13 3.7 copy
 preview thermohands-pose.mp4 0 9 6.8 '[0:v]fps=30,crop=960:530:46:80'
-preview scene-real-to-sim.mp4 0 10 4.3 '[0:v]crop=1280:658:2560:60'
+# Use the digital cousins gallery after the transition and crop out the legend.
+preview tactile-real-to-sim.mp4 7.5 6.5 5.42 '[0:v]crop=1920:1008:0:72'
 if [ "${1:-}" = "--backgrounds-only" ]; then exit 0; fi
 
 suffix=
@@ -75,5 +76,3 @@ preview radargen.mp4 2 8 2 \
   '[0:v]split=3[a][b][c];[a]crop=512:286:80:66,scale=640:358[top];[b]crop=512:286:80:384,scale=640:358,pad=640:362:0:4:white[bottom];[top][bottom]vstack[left];[c]crop=1010:954:1086:118,scale=640:-2,pad=640:720:0:(oh-ih)/2:white[right];[left][right]hstack'
 # TacFoundry switches from a grasp comparison to a gallery of digital cousins.
 preview tactile-real-to-sim.mp4 0 16.46 11.67 '[0:v]scale=960:-2:flags=lanczos'
-preview scene-real-to-sim.mp4 0 12 3 \
-  '[0:v]split[a][b];[a]crop=1088:650:96:64[left];[b]crop=1088:650:2656:64[right];[left][right]hstack,scale=1280:-2'
