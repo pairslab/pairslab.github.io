@@ -178,7 +178,7 @@ scalable-physical-ai:
       Footage and scene textures adapted from [Hoi!](https://hoi-dataset.ethz.ch/) by Tim Engelbracht et al. ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
     fit: contain
     demo: media/research/demos/tirecraft.mp4
-    attribution: Lab demo
+    attribution: Lab prototype
 
   - title: Camera-Conditioned Radar Data Generation
     short_title: RadarGen
