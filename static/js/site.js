@@ -212,6 +212,14 @@
         slide.setAttribute("aria-hidden", String(!active));
         choices[i].setAttribute("aria-pressed", String(active));
       });
+      const choice = choices[currentIndex];
+      const strip = choice.parentElement;
+      if (strip.scrollWidth > strip.clientWidth) {
+        strip.scrollTo({
+          left: choice.offsetLeft - (strip.clientWidth - choice.offsetWidth) / 2,
+          behavior: reducedMotion.matches ? "instant" : "smooth",
+        });
+      }
       const video = slides[currentIndex].querySelector("[data-hero-video]");
       if (video) {
         if (!video.poster) video.poster = video.dataset.poster;

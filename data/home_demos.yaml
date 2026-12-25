@@ -19,10 +19,13 @@ hidden-gems-ego-motion:
   preview_start: 2
   label: An estimated driving trajectory alongside the motion of radar points.
   captions: [Trajectory, Scene flow]
-firenav:
-  split: 0.51
-  preview_start: 2
-  label: A robot navigates a simulated warehouse with a heat source visible in the thermal view.
+firenav-light-smoke:
+  split: 0.5
+  label: A simulated indoor fire in light smoke, shown in camera and thermal views.
+  captions: [Camera, Thermal view]
+firenav-dense-smoke:
+  split: 0.5
+  label: In dense smoke, the camera view of the simulated fire turns gray while the thermal view still shows the room.
   captions: [Camera, Thermal view]
 
 palm-progress:

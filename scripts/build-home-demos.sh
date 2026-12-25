@@ -54,7 +54,10 @@ preview hidden-gems-scene-flow.mp4 0 8.8 3.6 \
 preview hidden-gems-motion-seg.mp4 0 8 3.5 \
   '[0:v]split[a][b];[a]crop=320:234:48:38[left];[b]crop=320:234:434:38[right];[left][right]hstack'
 preview hidden-gems-ego-motion.mp4 2 10 7 '[0:v]null'
-preview firenav.mp4 2 10 2 '[0:v]crop=836:320:0:68'
+preview firenav-light-smoke.mp4 0 10 3 \
+  '[0:v]split[a][b];[a]crop=446:356:10:58[left];[b]crop=446:356:473:58[right];[left][right]hstack'
+preview firenav-dense-smoke.mp4 0 10 3 \
+  '[0:v]split[a][b];[a]crop=446:356:10:58[left];[b]crop=446:356:473:58[right];[left][right]hstack'
 
 # Manipulation. Retain the final release in each task.
 preview palm-progress.mp4 0 13 3.7 '[0:v]crop=736:414:110:96'

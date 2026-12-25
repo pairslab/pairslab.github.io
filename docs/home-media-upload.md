@@ -28,7 +28,7 @@ The Research overview and direction pages read `data/research_topics.yaml` in fi
 
 Use `short_title` for the project selector and `outcome` for one or two sentences describing the work and what the demo shows. Both are optional. The overview falls back to `title` and a short excerpt from `summary`. The direction page shows the full summary. An image-only project can use `image` and `alt`. For multiple recordings, give each a short `label` so visitors can switch views. Each view opens its own full recording.
 
-The four links at the top of Research use `compact_title`, `cover` and `example` from `data/research.yaml`. The homepage controls, navigation and mascot passport share the same short name. Each section uses the official `display_title`, with `focus` on the overview and the original `paragraphs` on the direction page.
+The four links at the top of Research use `compact_title`, `cover` and `example` from `data/research.yaml`. The navigation and mascot passport share the same short name. The homepage chapter labels use `name` from `data/home_hero.yaml`. Each section uses the official `display_title`, with `focus` on the overview and the original `paragraphs` on the direction page.
 
 The outdoor navigation preview uses `focus_camera` to keep its depth inset outside the preview frame. Omit this setting for ordinary videos. The full recording always retains its original framing.
 

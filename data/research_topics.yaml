@@ -51,15 +51,18 @@ robust-autonomy:
     link_label: Explore Hidden Gems
     attribution: CVPR 2023 Highlight
 
-  - title: "FireNav: Hazard-Aware Navigation in Fire-ground Environment"
+  - title: Hazard-Aware Navigation in Fire-ground Environment
     short_title: FireNav
-    outcome: In a simulated warehouse fire, we test whether a robot reaches its goal without a collision. We also measure the highest temperature it encounters and total heat exposure.
-    summary: FireNav combines controllable fire simulation with synchronized thermal and 4D radar observations to benchmark PointGoal Navigation, evaluating goal completion and collision avoidance alongside peak temperature and cumulative heat exposure.
-    media_label: Fire rescue
-    poster: images/research/topics/firenav.jpg
+    outcome: FireNav evaluates whether a robot reaches its goal in simulated fireground environments without collision or excessive heat exposure. The light smoke and dense smoke views illustrate that dense smoke reduces RGB to near-uniform gray, while thermal still preserves the room layout.
+    summary: FireNav is a simulation benchmark for robot navigation in fireground environments. It provides synchronized RGB, thermal, LiDAR and 4D radar observations under light and dense smoke, and defines safe success as reaching the goal without collision while remaining within limits on peak temperature and cumulative heat exposure.
+    poster: images/research/topics/firenav-light-smoke.jpg
     fit: contain
-    demo: media/research/demos/firenav.mp4
-    attribution: Ongoing lab prototype · Not linked to a publication
+    demos:
+      - src: media/research/demos/firenav-light-smoke.mp4
+        label: Light smoke
+      - src: media/research/demos/firenav-dense-smoke.mp4
+        label: Dense smoke
+    attribution: 2026
 
 human-sensing:
   - title: Multimodal Human Motion Capture and Mesh Reconstruction
