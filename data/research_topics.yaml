@@ -159,15 +159,6 @@ embodied-autonomy:
     attribution: Ongoing lab prototype · Not linked to a publication
 
 scalable-physical-ai:
-  - title: "WorldForge: Learning Physics from Real-World Feedback"
-    short_title: WorldForge
-    outcome: We use real robot trials, including failed attempts, to refine the physical properties of a simulated scene. Here, a virtual arm moves fruit onto a plate.
-    summary: WorldForge is an agentic Real2Sim2Real framework that learns physical properties from real-world robot interactions and failures to continuously refine simulation. It enables the simulator and robot policy to co-evolve, with the aim of improving sim-to-real transfer.
-    media_label: Lab demonstration
-    fit: contain
-    demo: media/research/demos/scene-real-to-sim.mp4
-    attribution: Ongoing lab prototype · Not linked to a publication
-
   - title: "TacFoundry: Scaling Tactile Simulation through Touch-Calibrated Digital Cousins"
     short_title: TacFoundry
     outcome: TacFoundry combines images and touch to simulate how objects deform in a robot’s grasp. Robots can practice handling virtual objects that vary in shape, stiffness and internal structure.

@@ -27,5 +27,5 @@
 
 - direction: scalable-physical-ai
   name: Simulation & Robot Learning
-  featured_demo: scene-real-to-sim
+  featured_demo: tactile-real-to-sim
   lede: We recreate real scenes in simulation and generate training data to help robots adapt to new objects, tasks and environments.

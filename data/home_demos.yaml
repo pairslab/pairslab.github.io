@@ -66,7 +66,3 @@ radargen:
 tactile-real-to-sim:
   label: Real and simulated grasps appear alongside tactile readings from the gripper pads. Color maps then show how contact varies across virtual objects.
   captions: [Tactile simulation]
-scene-real-to-sim:
-  split: 0.5
-  label: Real fruit and tableware beside a simulated robot moving fruit onto a plate.
-  captions: [Real scene, Simulation]

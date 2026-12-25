@@ -180,8 +180,7 @@ html:has(.site-search[open], .demo-dialog[open]) { overflow: hidden; }
     linear-gradient(90deg, #002449c9, #001b39b8 45%, #00102015 78%),
     linear-gradient(0deg, #001530b5, transparent 42%, transparent 79%, #00153040);
 }
-.hero-backdrop[data-hero-video="guide-navigation"],
-.hero-backdrop[data-hero-video="scene-real-to-sim"] {
+.hero-backdrop[data-hero-video="guide-navigation"] {
   transform: scaleX(-1);
 }
 @media (orientation: portrait) {
