@@ -56,6 +56,10 @@ thermohands-pose:
   label: A person pours water into a mug. Red and blue lines mark finger joints beside a 3D model of the same hand movements.
   captions: [Hand joints, 3D mesh]
 
+tirecraft:
+  split: 0.5
+  label: A phone video and a Pixel Art reconstruction show the same drawer opening. The recording pauses while more doors and drawers open in the simulation.
+  captions: [Phone video, Pixel Art]
 seeking-physics:
   split: 0.5
   label: Two generated views of a tennis ball on water compare a baseline model with physics guidance.

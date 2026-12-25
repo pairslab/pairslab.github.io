@@ -168,6 +168,18 @@ scalable-physical-ai:
     demo: media/research/demos/tactile-real-to-sim.mp4
     attribution: Ongoing lab prototype · Not linked to a publication
 
+  - title: "TireCraft: Contact-Faithful Programmatic Real2Sim from Monocular Interaction Videos"
+    short_title: TireCraft
+    outcome: A phone video shows someone pulling open a kitchen drawer. In TireCraft’s simulation, you can also open the oven next to it and the glass cabinet doors above the counter, even though nobody touches them in the video.
+    summary: A phone video shows someone pulling open a kitchen drawer. If you step into the simulated kitchen, can you open the oven next to the drawer or the glass cabinet doors above the counter? TireCraft lets you try both, even though no one touches those doors in the recording. You can also pull out a storage bin in the playroom, open the living room sideboard or try the office filing cabinets one door at a time.
+    media_label: Real video and Pixel Art
+    media_note: In each room, the phone video (left) and Pixel Art reconstruction (right) start in sync. The video then holds on a still frame while TireCraft shows what else can move.
+    media_credit: >-
+      Footage and scene textures adapted from [Hoi!](https://hoi-dataset.ethz.ch/) by Tim Engelbracht et al. ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+    fit: contain
+    demo: media/research/demos/tirecraft.mp4
+    attribution: Lab demo
+
   - title: Camera-Conditioned Radar Data Generation
     short_title: RadarGen
     outcome: RadarGen turns images from several vehicle cameras into a radar point cloud. The overhead view shows where the model places the radar returns.
